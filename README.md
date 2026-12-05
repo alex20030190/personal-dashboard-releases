@@ -1,4 +1,4 @@
-# AT's Personal Dashboard
+# AT's Personal Dashboard: Manifesto
 
 Life is messy, and you try to mitigate that using different systems of organization. A to-do list to keep track of what needs to be done. A wish list for the moonshot projects that you never quite have the time for. A journal for logging your days and weeks. Word documents scattered around your file system. The list of lists goes on.
 
